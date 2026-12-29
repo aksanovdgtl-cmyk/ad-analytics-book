@@ -15,7 +15,7 @@ Free PDF and EPUB, no registration. Licensed under [CC BY-ND 4.0](LICENSE). The 
 ## Скачать
 
 - Страница книги: [aksanov.digital/books/ad-analytics](https://aksanov.digital/books/ad-analytics)
-- PDF и EPUB: [последний релиз](https://github.com/aksanovdgtl-cmyk/ad-analytics-book/releases/latest)
+- Файлы: [PDF](https://github.com/aksanovdgtl-cmyk/ad-analytics-book/raw/main/ad-analytics-book-ru-v1.0.pdf), [EPUB](https://github.com/aksanovdgtl-cmyk/ad-analytics-book/raw/main/ad-analytics-book-ru-v1.0.epub)
 
 Версия стоит в имени файла (`ad-analytics-book-ru-v1.0.pdf`): по ней видно, устарела ли ваша копия.
 
