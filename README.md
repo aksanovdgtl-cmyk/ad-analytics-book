@@ -1,5 +1,7 @@
 # Аналитика рекламы 2027. Как анализировать рекламу в эпоху ИИ и анонимности
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746330.svg)](https://doi.org/10.5281/zenodo.25746330)
+
 ![Обложка книги «Аналитика рекламы 2027»](cover.png)
 
 Книга о том, каким цифрам в рекламных отчетах верить, когда часть людей анонимна, клик забирает ответ ИИ, а конверсии считает модель. 171 страница, 14 глав, словарь и шесть шаблонов. Книга бесплатная, скачивание без регистрации и без формы.
@@ -16,6 +18,7 @@ Free PDF and EPUB, no registration. Licensed under [CC BY-ND 4.0](LICENSE). The 
 
 - Страница книги: [aksanov.digital/books/ad-analytics](https://aksanov.digital/books/ad-analytics)
 - Файлы: [PDF](https://github.com/aksanovdgtl-cmyk/ad-analytics-book/raw/main/ad-analytics-book-ru-v1.0.pdf), [EPUB](https://github.com/aksanovdgtl-cmyk/ad-analytics-book/raw/main/ad-analytics-book-ru-v1.0.epub)
+- Zenodo: [doi.org/10.5281/zenodo.25746330](https://doi.org/10.5281/zenodo.25746330) (PDF)
 
 Версия стоит в имени файла (`ad-analytics-book-ru-v1.0.pdf`): по ней видно, устарела ли ваша копия.
 
@@ -69,7 +72,7 @@ Free PDF and EPUB, no registration. Licensed under [CC BY-ND 4.0](LICENSE). The 
 
 ## Как цитировать
 
-Аксанов М. Аналитика рекламы 2027. Как анализировать рекламу в эпоху ИИ и анонимности. Версия 1.0. 2026. https://aksanov.digital/books/ad-analytics
+Аксанов М. Аналитика рекламы 2027. Как анализировать рекламу в эпоху ИИ и анонимности. Версия 1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25746330
 
 Данные для ссылок в формате APA и BibTeX лежат в [CITATION.cff](CITATION.cff), GitHub показывает их кнопкой «Cite this repository».
 
